@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Sovel :(</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#0f172a,#3b0764,#111827);
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+.card{
+  max-width:850px;
+  width:100%;
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.18);
+  border-radius:25px;
+  padding:35px;
+  box-shadow:0 20px 60px rgba(0,0,0,.4);
+}
+h1{
+  font-size:55px;
+  color:#ffb4d6;
+  margin-bottom:20px;
+  text-shadow:0 0 20px #ff4da6;
+}
+button{
+  padding:15px 28px;
+  border:none;
+  border-radius:50px;
+  background:#ff4da6;
+  color:white;
+  font-size:18px;
+  cursor:pointer;
+  margin:20px 0;
+}
+button:hover{background:#ff2f92}
+.hidden{display:none}
+.heart{
+  width:220px;
+  height:200px;
+  background:#ff4d6d;
+  margin:35px auto;
+  transform:rotate(-45deg);
+  position:relative;
+  animation:beat 1.3s infinite;
+}
+.heart:before,.heart:after{
+  content:"";
+  width:220px;
+  height:200px;
+  background:#ff4d6d;
+  border-radius:50%;
+  position:absolute;
+}
+.heart:before{top:-110px;left:0}
+.heart:after{left:110px;top:0}
+@keyframes beat{
+  0%,100%{transform:rotate(-45deg) scale(1)}
+  50%{transform:rotate(-45deg) scale(1.08)}
+}
+.message{
+  background:rgba(0,0,0,.25);
+  border-radius:20px;
+  padding:25px;
+  line-height:1.8;
+  font-size:18px;
+  text-align:left;
+}
+.final{
+  margin-top:20px;
+  font-size:25px;
+  color:#ffd1e8;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>SORRY SOVEL :(</h1>
+  <p>I made this because I really want you to know how I feel.</p>
+
+  <button onclick="openFeelings()">Click to open my feelings</button>
+
+  <div id="feelings" class="hidden">
+    <div class="heart"></div>
+
+    <div class="message">
+      <p>Dear Sovel_rick,</p>
+
+      <p>
+        I am really sorry from my heart. I know I joked about you many times,
+        laughed at your videos, and said bad words. At that time I acted like it
+        was just fun, but now I understand that it was not okay.
+      </p>
+
+      <p>
+        You used to get angry or irritated sometimes, but then you became normal
+        again. I thought everything was fine, but this time I know I broke your
+        trust. That hurts me because you were my friend, and I should have
+        respected you more.
+      </p>
+
+      <p>
+        I am also sorry for going to your idea and doing something in HauntedMc.
+        I should not have done that without thinking about how you would feel.
+        Your ideas matter, your feelings matter, and I should have understood
+        that before.
+      </p>
+
+      <p>
+        I do not want to lose you as a friend because of my stupid jokes and bad
+        behavior. I know saying sorry does not instantly fix everything, but I
+        truly mean it. I will try to become better, control my words, and respect
+        you properly.
+      </p>
+
+      <p>
+        You do not have to forgive me immediately, but I hope one day you can
+        trust me again. I am really sorry, Sovel. I never wanted to hurt you this
+        much.
+      </p>
+
+      <p class="final">SORRY SOVEL_RICK 💔</p>
+    </div>
+  </div>
+</div>
+
+<script>
+function openFeelings(){
+  document.getElementById("feelings").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
